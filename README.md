@@ -4,13 +4,13 @@ A comprehensive desktop application for data import, cleaning, analysis, and vis
 
 ## Features
 
-### 📁 Data Import
+### Data Import
 - Upload CSV files with file browser
 - Preview first 50 rows in a table view
 - Automatic data loading and validation
 - Support for large datasets
 
-### 🧹 Data Cleaning
+### Data Cleaning
 - **Auto Clean**: Automatically detects data types and applies appropriate cleaning methods
 - **Manual Cleaning**: Select specific columns and cleaning methods
 - **Cleaning Methods**:
@@ -19,7 +19,7 @@ A comprehensive desktop application for data import, cleaning, analysis, and vis
   - Continuous numerical: Fill missing values using linear regression
 - Real-time cleaning summary and preview
 
-### 📊 Statistics
+###  Statistics
 - **Selective Analysis**: Choose specific columns for statistical analysis
 - **Full Report**: Generate comprehensive statistics for all columns
 - **Statistical Measures**:
@@ -29,7 +29,7 @@ A comprehensive desktop application for data import, cleaning, analysis, and vis
   - Skewness, Kurtosis
 - **Export Options**: Save reports as Excel (.xlsx) or PDF
 
-### 📈 Data Analysis (Machine Learning)
+###  Data Analysis (Machine Learning)
 - **Model Selection**:
   - Linear Regression
   - Multiple Linear Regression
@@ -47,7 +47,7 @@ A comprehensive desktop application for data import, cleaning, analysis, and vis
   - Regression: R² Score, MSE, RMSE, MAE
 - **Visualization**: Confusion matrix plots and regression scatter plots
 
-### 📉 Data Visualization
+###  Data Visualization
 - **Graph Types**:
   - Line Plot
   - Bar Plot
