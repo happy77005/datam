@@ -1,6 +1,6 @@
-# DataTool - Python Desktop Data Analysis Application
+# Data Axon - Python Desktop Data Analytics Application
 
-A comprehensive desktop application for data import, cleaning, analysis, and visualization built with PyQt5.
+A comprehensive desktop application for data import, cleaning, analysis, apply ML analytics and visualization built with PyQt5.
 
 ## Features
 
